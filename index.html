@@ -1,1 +1,108 @@
-mtst tmyです
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>Tomoya Matsushita</title>
+
+<style>
+
+body{
+margin:0;
+font-family: "Segoe UI", sans-serif;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+color:white;
+}
+
+/* 動く背景 */
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background: linear-gradient(270deg,#0f2027,#203a43,#2c5364,#6a11cb,#2575fc);
+background-size:1000% 1000%;
+animation:bgMove 15s ease infinite;
+z-index:-1;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* カード */
+
+.card{
+backdrop-filter: blur(15px);
+background: rgba(255,255,255,0.08);
+padding:50px;
+border-radius:25px;
+text-align:center;
+width:350px;
+box-shadow:0 15px 40px rgba(0,0,0,0.4);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+}
+
+/* 名前 */
+
+.name{
+font-size:34px;
+letter-spacing:3px;
+font-weight:600;
+}
+
+/* ライン */
+
+.line{
+width:70px;
+height:3px;
+background:white;
+margin:20px auto;
+opacity:0.8;
+}
+
+/* セクション */
+
+.section{
+margin-top:25px;
+font-size:18px;
+opacity:0.9;
+}
+
+.hobby{
+font-size:22px;
+margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="name">松下 倫也</div>
+
+<div class="line"></div>
+
+<div class="section">
+<p>Hobby</p>
+<div class="hobby">🎧 音楽</div>
+</div>
+
+</div>
+
+</body>
+</html>
